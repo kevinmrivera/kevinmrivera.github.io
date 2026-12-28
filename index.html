@@ -1,242 +1,163 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Home | Kevin Rivera</title>
-  <meta name="description" content="Kevin Rivera — IT Infrastructure & Cybersecurity. Hybrid cloud, identity, endpoint management, compliance, and automation." />
-
-  <!-- Canonical points to the clean homepage URL -->
-  <link rel="canonical" href="/" />
-
-  <!-- Use root CSS now -->
-  <link rel="stylesheet" href="/indexstyles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KMR Tech | Cybersecurity &amp; IT Infrastructure Consulting</title>
+<meta name="description" content="Work directly with Kevin Rivera to secure business networks, manage on-premises servers, migrate to Azure and Microsoft 365, and automate IT operations.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#092d35;font:17px/1.6 Arial,sans-serif;--green:#007564;--line:#cedfdc}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:var(--green)}
+a:focus-visible,summary:focus-visible{outline:3px solid #e79835;outline-offset:4px}
+.wrap{width:min(1152px,89%);margin:auto}
+header,.brand,nav,.buttons,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{min-height:84px}
+.brand{font-size:24px;font-weight:750;letter-spacing:-1px;gap:10px}
+nav{font-size:15px;font-weight:600;gap:36px}
+.btn{display:inline-flex;align-items:center;gap:22px;background:#006e5f;color:white;padding:14px 23px;border-radius:7px;font:bold 16px/1.4 Arial}
+.btn:hover{background:#0b363c;color:white}
+header .btn{padding:11px 19px;background:#092d35;font-size:15px}
+header .btn:hover{background:var(--green)}
+.hero{background:radial-gradient(ellipse at 80% 55%,#d0f3e9,transparent 52%),#eff8f6;border-block:1px solid var(--line);overflow:hidden}
+.top{display:grid;grid-template-columns:53% 47%;align-items:center;padding:68px 0 74px}
+.art{width:113%;margin-left:-4%;display:block}
+small{display:flex;align-items:center;gap:12px;font:bold 12px/1.5 monospace;letter-spacing:1.6px;color:var(--green);text-transform:uppercase}
+small:before{content:'';width:27px;height:2px;background:currentColor}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.06;letter-spacing:-.055em}
+h1{font-size:clamp(39px,4.85vw,63px);margin:23px 0}
+span{color:var(--green)}
+p{color:#466169}
+.top p{font-size:19px;max-width:490px}
+.buttons{justify-content:start;margin-top:32px;font-size:16px;font-weight:bold;gap:28px}
+section{padding:80px 0}
+h2{margin:14px 0 34px;font-size:clamp(36px,4vw,51px)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+article{padding:30px;border:1px solid var(--line);border-radius:12px}
+article svg{width:36px;height:36px;color:var(--green)}
+h3{font-size:24px;letter-spacing:-.035em;margin:18px 0 12px}
+article p,details{font-size:16px}
+details{margin-top:18px}
+summary{cursor:pointer;color:var(--green);font-weight:bold;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';float:right;font-size:20px;line-height:1.2}
+details[open] summary:after{content:'−'}
+details p{margin-top:12px}
+#work{background:#092d35;color:white}
+#work small,#work b{color:#7ce9cb}
+#work p,#work details{color:#d0dfdf}
+#work article{border-color:#396066}
+#work h3{font-size:27px;margin-bottom:20px}
+#work b{font:14px monospace}
+.row{align-items:start;gap:8%}
+.row>div{flex:1}
+.row p{font-size:18px}
+.creds a{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0;font-size:15px;font-weight:bold}
+.creds a:after{content:'↗';color:var(--green)}
+#contact{background:#daf4ec;text-align:center}
+#contact p{max-width:510px;margin:0 auto 24px}
+#contact h2{margin:0 0 16px}
+footer{padding:26px 0;font-size:14px}
+@media(max-width:1000px){
+.grid{grid-template-columns:repeat(2,1fr)}
+#work .grid{grid-template-columns:1fr}
+nav{gap:16px}
+.buttons{gap:14px;font-size:14px}
+.btn{font-size:14px;padding:13px}
+}
+@media(max-width:800px){
+header{flex-wrap:wrap;gap:0;padding-top:14px}
+nav{order:3;width:100%;padding:12px 0;font-size:14px}
+.top,.grid,.row{display:block}
+.top{padding:44px 0 10px}
+.art{width:100%;max-width:430px;margin:12px auto 0}
+.top p{font-size:17px}
+h1{font-size:clamp(29px,9.1vw,59px);margin:15px 0}
+section{padding:48px 0}
+article,.creds{margin-top:16px}
+article{padding:24px}
+.brand{font-size:20px;gap:6px}
+header .btn{font-size:13px;padding:10px 12px}
+.buttons{flex-wrap:wrap;margin-top:22px}
+small{font-size:11px}
+}
+</style>
 </head>
-
-<body>
-
-<nav class="topnav" aria-label="Primary navigation">
-  <a class="active" href="/">Home</a>
-  <a href="/projects/">Projects</a>
-  <a href="/infrastructure/">Infrastructure</a>
-  <a href="/cybersecurity/">Cybersecurity</a>
-  <a href="/automation/">Automation</a>
-  <a href="/homelab/">Home Labs</a>
-</nav>
-
-<header class="hero">
-  <div class="hero-left">
-    <p class="kicker">IT Infrastructure &amp; Cybersecurity</p>
-    <h1>Kevin Rivera</h1>
-    <p class="headline">
-      Hybrid Cloud • Identity • Endpoint Management • Compliance • Automation
-    </p>
-
-    <details class="skills" role="group">
-      <summary class="skills-summary">
-        <span class="skills-label">Click to view skills</span>
-        <span class="skills-chevron" aria-hidden="true">▾</span>
-      </summary>
-
-      <div class="skills-body" aria-label="Skill categories">
-        <div class="skills-chips">
-          <span class="skill-chip s-cloud">Cloud &amp; Infrastructure</span>
-          <span class="skill-chip s-id">Identity &amp; Access</span>
-          <span class="skill-chip s-endpoint">Endpoint Management</span>
-          <span class="skill-chip s-secops">Security Operations</span>
-          <span class="skill-chip s-email">Email Security</span>
-          <span class="skill-chip s-dns">DNS / CDN / Domains</span>
-          <span class="skill-chip s-file">File Management</span>
-          <span class="skill-chip s-ops">IT Operations</span>
-          <span class="skill-chip s-automation">Automation &amp; Scripting</span>
-          <span class="skill-chip s-dr">Disaster Recovery</span>
-          <span class="skill-chip s-compliance">Compliance &amp; Governance</span>
-        </div>
-
-        <p class="skills-note">
-          Categories shown at a high level (portfolio-safe).
-        </p>
-      </div>
-    </details>
-  </div>
-
-  <div class="hero-right">
-    <div class="terminal">
-      <div class="terminal-bar">
-        <span class="dot red"></span>
-        <span class="dot yellow"></span>
-        <span class="dot green"></span>
-        <span class="term-title">portfolio://kevin-rivera</span>
-      </div>
-
-      <pre><code>$ whoami
-Kevin Rivera
-
-$ focus
-Hybrid infrastructure, security operations, and cloud modernization
-
-$ core
-Windows Server | Microsoft Ecosystem | Azure | VMware | Automation
-
-$ status
-Building resilient, scalable environments with measurable risk reduction</code></pre>
-    </div>
-  </div>
+<body id="home">
+<header class="wrap">
+<a class="brand" href="#home"><svg width="36" height="38" viewBox="0 0 36 38" aria-hidden="true"><path fill="#007564" d="M1 9L17 0V10L10 14V33L1 28Z"/><path fill="#092d35" d="M13 17L34 5V15L24 21L35 28L26 34L13 26Z"/></svg>KMR Tech</a>
+<nav><a href="#services">Services</a><a href="#work">Project examples</a><a href="#about">About</a></nav>
+<a class="btn" href="#contact">Get in touch ↗</a>
 </header>
-
-<section class="content">
-  <h2>About</h2>
-
-  <p>
-    I am an IT Infrastructure and Cybersecurity professional with over seven years of experience
-    designing, managing, and securing hybrid enterprise environments. My expertise spans on-premise
-    Windows Server infrastructure, Active Directory architecture, Azure cloud services, VMware,
-    Google Workspace, Microsoft 365, macOS and Windows environments, endpoint management, and
-    security-focused operational practices.
-  </p>
-
-  <p>
-    My experience includes supporting organizations across global nonprofit, legal and professional
-    services, executive search and financial recruiting, consumer goods, and marketing environments.
-    Working across diverse operational models has strengthened my ability to design secure, scalable
-    infrastructure solutions aligned to regulatory, performance, and business growth objectives.
-  </p>
-
-  <p>
-    I specialize in hybrid infrastructure architecture integrating on-premise systems with cloud identity
-    and access controls. My work has supported initiatives aligned with HIPAA and NIST frameworks,
-    including hybrid identity management, endpoint automation, audit readiness, and vulnerability remediation.
-  </p>
-
-  <div class="panel">
-    <div class="panel-head">
-      <div>
-        <h2>Certifications</h2>
-        <p class="panel-sub">
-          Official digital badges linked to public verification. No credential IDs are displayed on this site.
-        </p>
-      </div>
-      <div class="panel-note">
-        <span class="status-pill">Verified Links</span>
-      </div>
-    </div>
-
-    <div class="cert-list">
-
-      <a class="cert-item" href="https://www.credly.com/badges/b4c0e741-e6a5-4eb9-a143-36aa84234758/public_url" target="_blank" rel="noopener">
-        <div class="cert-badge">
-          <img src="/images/certs/Securityplus.png" alt="CompTIA Security+ badge">
-        </div>
-        <div class="cert-info">
-          <div class="cert-title-row">
-            <h3>CompTIA Security+ (ce)</h3>
-            <span class="cert-vendor vendor-comptia">CompTIA</span>
-          </div>
-          <p class="cert-desc">Core security foundations: risk, identity, network security, operations, and incident response.</p>
-          <div class="cert-meta">
-            <span class="meta-chip">Credential Verification</span>
-            <span class="meta-link">Open badge ↗</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="cert-item" href="https://www.credly.com/badges/258154a9-ab93-415b-b65c-40572641a6c2/public_url" target="_blank" rel="noopener">
-        <div class="cert-badge">
-          <img src="/images/certs/CySAplus.png" alt="CompTIA CySA+ badge">
-        </div>
-        <div class="cert-info">
-          <div class="cert-title-row">
-            <h3>CompTIA CySA+ (ce)</h3>
-            <span class="cert-vendor vendor-comptia">CompTIA</span>
-          </div>
-          <p class="cert-desc">Security analytics, detection, response workflows, and vulnerability management practices.</p>
-          <div class="cert-meta">
-            <span class="meta-chip">Credential Verification</span>
-            <span class="meta-link">Open badge ↗</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="cert-item" href="https://www.credly.com/badges/edd0625c-28dc-4599-929a-36c3937a5f52/public_url" target="_blank" rel="noopener">
-        <div class="cert-badge">
-          <img src="/images/certs/PenTestplus.png" alt="CompTIA PenTest+ badge">
-        </div>
-        <div class="cert-info">
-          <div class="cert-title-row">
-            <h3>CompTIA PenTest+ (ce)</h3>
-            <span class="cert-vendor vendor-comptia">CompTIA</span>
-          </div>
-          <p class="cert-desc">Pen testing concepts, assessment methodology, reporting, and remediation alignment.</p>
-          <div class="cert-meta">
-            <span class="meta-chip">Credential Verification</span>
-            <span class="meta-link">Open badge ↗</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="cert-item" href="https://learn.microsoft.com/api/credentials/share/en-us/KevinRivera-1147/91DFB47DB592F0B7?sharingId=C7CB5D16962175F3" target="_blank" rel="noopener">
-        <div class="cert-badge">
-          <img src="/images/certs/azure-admin.png" alt="Microsoft Azure Administrator Associate badge">
-        </div>
-        <div class="cert-info">
-          <div class="cert-title-row">
-            <h3>Microsoft Certified: Azure Administrator Associate</h3>
-            <span class="cert-vendor vendor-ms">Microsoft</span>
-          </div>
-          <p class="cert-desc">Azure administration across compute, networking, storage, identity, governance, and operations.</p>
-          <div class="cert-meta">
-            <span class="meta-chip">Credential Verification</span>
-            <span class="meta-link">Open credential ↗</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="cert-item" href="https://learn.microsoft.com/api/credentials/share/en-us/KevinRivera-1147/CFF72B906F45B5B6?sharingId=C7CB5D16962175F3" target="_blank" rel="noopener">
-        <div class="cert-badge">
-          <img src="/images/certs/azure-architect.png" alt="Microsoft Azure Solutions Architect Expert badge">
-        </div>
-        <div class="cert-info">
-          <div class="cert-title-row">
-            <h3>Microsoft Certified: Azure Solutions Architect Expert</h3>
-            <span class="cert-vendor vendor-ms">Microsoft</span>
-          </div>
-          <p class="cert-desc">Architecture, design, and implementation of secure, scalable Azure solutions.</p>
-          <div class="cert-meta">
-            <span class="meta-chip">Credential Verification</span>
-            <span class="meta-link">Open credential ↗</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="cert-item" href="https://www.credly.com/badges/20354730-ad94-49e7-bbf4-8a56070f45a3/public_url" target="_blank" rel="noopener">
-        <div class="cert-badge">
-          <img src="/images/certs/isc2-cc.png" alt="ISC2 Certified in Cybersecurity badge">
-        </div>
-        <div class="cert-info">
-          <div class="cert-title-row">
-            <h3>ISC2 Certified in Cybersecurity (CC)</h3>
-            <span class="cert-vendor vendor-isc2">ISC2</span>
-          </div>
-          <p class="cert-desc">Security principles, risk, incident response basics, and governance-aligned controls.</p>
-          <div class="cert-meta">
-            <span class="meta-chip">Credential Verification</span>
-            <span class="meta-link">Open badge ↗</span>
-          </div>
-        </div>
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<footer class="footer">
-  <p>© <span id="year"></span> Kevin Rivera</p>
-</footer>
-
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
-</body>
-</html>
+<main>
+<div class="hero"><div class="wrap top">
+<div>
+<small>Independent IT consulting</small>
+<h1>Secure your systems.<br><span>Simplify your IT.</span></h1>
+<p>Get hands-on help protecting your business, upgrading on-premises infrastructure and moving workloads to the cloud.</p>
+<div class="buttons"><a class="btn" href="#contact">Discuss a project ↗</a><a href="#services">Explore services ↓</a></div>
+</div>
+<svg class="art" viewBox="0 0 -5 -35 620 520" aria-hidden="true">
+<defs>
+<pattern id="mesh" width="72" height="40" patternUnits="userSpaceOnUse"><path d="M0 0L72 40M72 0L0 40" stroke="#589e93" opacity=".23" fill="none"/></pattern>
+<radialGradient id="fade"><stop offset=".54" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+<mask id="mask"><rect width="600" height="480" fill="url(#fade)"/></mask>
+<linearGradient id="lid" x2=".8" y2=".9"><stop stop-color="#47777c"/><stop offset="1" stop-color="#11383f"/></linearGradient>
+<linearGradient id="glass" x2=".6" y2="1"><stop stop-color="#8fffe1"/><stop offset="1" stop-color="#00b598"/></linearGradient>
+<filter id="blur" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="13"/></filter>
+<g id="unit" stroke-linejoin="round">
+<path d="M130 0L310 97L490 0V48L310 146L130 48Z" fill="#05252e" stroke="#05252e" stroke-width="9"/>
+<path d="M130 0L310 97V146L130 48Z" fill="#16454e" stroke="#16454e" stroke-width="8"/>
+<path d="M130 0L310 -98L490 0L310 98Z" fill="url(#lid)" stroke="#326069" stroke-width="8"/>
+<path d="M130 3L310 101L490 3" fill="none" stroke="#85b9b5" stroke-width="1.6"/>
+<g transform="matrix(1 .545 0 1 144 22)">
+<rect width="149" height="22" rx="4" fill="#092d35"/>
+<path d="M10 11H72" stroke="#6cfcd7" stroke-width="4" stroke-dasharray="2 4"/>
+<circle cx="124" cy="11" r="3" fill="#47f1c4"/><circle cx="136" cy="11" r="3" fill="#e5fff9"/>
+</g>
+<path transform="matrix(1 -.545 0 1 330 113)" d="M0 0H136" stroke="#316069" stroke-width="20" stroke-dasharray="3 5"/>
+</g>
+<g id="node"><ellipse rx="14" ry="8" fill="#e6fffa" stroke="#008775" stroke-width="2"/><ellipse rx="6" ry="3.5" fill="#008775"/></g>
+</defs>
+<rect width="600" height="480" fill="url(#mesh)" mask="url(#mask)"/>
+<path d="M310 231L60 365M310 231L560 365M310 231L65 97M310 231L552 99M310 270L141 362V414M310 270L480 362V414" fill="none" stroke="#249a8d" stroke-width="2"/>
+<use href="#node" x="60" y="365"/><use href="#node" x="560" y="365"/><use href="#node" x="65" y="97"/><use href="#node" x="552" y="99"/><use href="#node" x="141" y="414"/><use href="#node" x="480" y="414"/>
+<path d="M110 322L310 210L510 322L310 445Z" fill="#006958" opacity=".35" filter="url(#blur)"/>
+<path d="M120 298L310 195L500 298L310 403Z" fill="#97ebd7" stroke="#069c83" stroke-width="2"/>
+<use href="#unit" y="241"/>
+<path d="M143 229L310 320L477 229" stroke="#35e8be" stroke-width="10" fill="none"/>
+<use href="#unit" y="165"/>
+<path d="M143 153L310 244L477 153" stroke="#35e8be" stroke-width="10" fill="none"/>
+<use href="#unit" y="89" transform="translate(0 0)"/>
+<g transform="translate(310 87) scale(1 .61) rotate(-30)">
+<path d="M0 -88Q42 -52 89 -50Q87 49 0 96Q-87 49 -89 -50Q-42 -52 0 -88Z" fill="url(#glass)" stroke="#90ffe1" stroke-width="4"/>
+<path d="M-39 0L-10 30L43 -26" stroke="#093b40" stroke-width="16" fill="none" stroke-linejoin="round"/>
+</g>
+</svg>
+</div></div>
+<section class="wrap" id="services"><small>Services</small><h2>Where I can help</h2>
+<div class="grid">
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2L21 6V11Q21 18 12 22Q3 18 3 11V6ZM8 11L11 14L16 9"/></svg><h3>Cybersecurity</h3><p>Find gaps in email, endpoint and network protection. Get a prioritized plan for closing them.</p><details><summary>Service details</summary><p>Review firewall rules and email authentication, centralize security logs and test alerts with your team.</p></details></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 3H22V10H2ZM2 14H22V21H2ZM6 6.5H8M6 17.5H8"/></svg><h3>On-premises infrastructure</h3><p>Upgrade Windows servers, separate network traffic and plan for equipment failures.</p><details><summary>Service details</summary><p>Map server dependencies, review Active Directory and Group Policy, configure VLANs and document recovery steps.</p></details></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 19A5 5 0 0 1 5 9A7 7 0 0 1 19 9A5 5 0 0 1 18 19ZM12 15V8M9 11L12 8L15 11"/></svg><h3>Cloud &amp; Microsoft 365</h3><p>Move email, files and servers to Microsoft 365 or Azure with a plan for each stage.</p><details><summary>Service details</summary><p>Inventory workloads, map permissions, run a pilot and prepare rollback steps. Verify mail flow, file access and connectivity after the move.</p></details></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7M3 21V19Q3 14 12 14M15 18L18 21L23 15"/></svg><h3>Identity &amp; access</h3><p>Make it easier for employees to sign in and remove access when someone leaves.</p><details><summary>Service details</summary><p>Connect Active Directory to Entra ID, set up single sign-on and roll out multifactor authentication and Conditional Access in stages.</p></details></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 17H2V4H21V8M8 17V21M5 21H12M15 10H22V22H15Z"/></svg><h3>Device management</h3><p>Set consistent security standards across company laptops, desktops and mobile devices.</p><details><summary>Service details</summary><p>Configure Intune enrollment, disk encryption, update policies and compliance reporting. Test the setup with a small group before rollout.</p></details></article>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 6L2 12L8 18M16 6L22 12L16 18M14 3L10 21"/></svg><h3>IT automation</h3><p>Reduce manual work in account setup, access reviews and recurring reports.</p><details><summary>Service details</summary><p>Build PowerShell scripts and workflows to collect account data, flag changes in privileged groups and deliver scheduled reports.</p></details></article>
+</div></section>
+<section id="work"><div class="wrap"><small>Project examples</small><h2>Past work</h2>
+<div class="grid">
+<article><b>01 / Identity</b><h3>Moving sign-ins from Okta to Entra ID</h3><p>Mapped applications to their sign-in requirements, tested access with pilot users and checked that staff could still reach their apps after the switch.</p></article>
+<article><b>02 / Cloud</b><h3>Moving VMware workloads to Azure</h3><p>Reviewed server dependencies, planned the order of migration and checked connectivity and application performance after cutover.</p></article>
+<article><b>03 / Devices</b><h3>Managing Windows and Mac devices together</h3><p>Cleaned up duplicate accounts, connected Active Directory to Entra ID and tested enrollment and compliance policies on both platforms.</p></article>
+</div></div></section>
+<section class="wrap row" id="about">
+<div><small>Your consultant</small><h2>Work directly with<br>Kevin Rivera</h2><p>I’ve spent over seven years managing infrastructure and security for organizations in professional services, recruiting, consumer goods and the nonprofit sector. I’ll work with your team to identify what needs attention first, test changes and document how to maintain them.</p></div>
+<div class="creds"><h3>Certifications</h3>
+<a href="https://www.credly.com/badges/b4c0e741-e6a5-4eb9-a143-36aa84234758/public_url">CompTIA Security+ (ce)</a><a href="https://www.credly.com/badges/258154a9-ab93-415b-b65c-40572641a6c2/public_url">CompTIA CySA+ (ce)</a><a href="https://www.credly.com/badges/edd0625c-28dc-4599-929a-36c3937a5f52/public_url">CompTIA PenTest+ (ce)</a><a href="https://learn.microsoft.com/api/credentials/share/en-us/KevinRivera-1147/91DFB47DB592F0B7?sharingId=C7CB5D16962175F3">Azure Administrator Associate</a><a href="https://learn.microsoft.com/api/credentials/share/en-us/KevinRivera-1147/CFF72B906F45B5B6?sharingId=C7CB5D16962175F3">Azure Solutions Architect Expert</a><a href="https://www.credly.com/badges/20354730-ad94-49e7-bbf4-8a56070f45a3/public_url">ISC2 Certified in Cybersecurity (CC)</a>
+</div></section>
+<section id="contact"><div class="wrap"><h2>What are you looking to change?</h2><p>Email me a brief description of your project, the systems you use and your ideal timeline. Leave out passwords and sensitive data.</p><a class="btn" href="mailto:kevin@kmrtech.org?subject=IT%20consulting%20inquiry">kevin@kmrtech.org ↗</a></div></section>
+</main>
+<footer class="wrap">© KMR Tech <a href="#home">Back to top ↑</a></footer>
+</body></html>
