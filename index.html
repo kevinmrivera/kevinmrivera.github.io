@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KMR Tech | Cybersecurity &amp; IT Infrastructure Consulting</title>
-<meta name="description" content="Work directly with Kevin Rivera to secure business networks, manage on-premises servers, migrate to Azure and Microsoft 365, and automate IT operations.">
+<meta name="description" content="KMR Tech helps businesses secure networks, modernize on-premises systems, migrate to Azure and Microsoft 365, and prepare for audits.">
 <style>
 *{box-sizing:border-box}
-body{margin:0;color:#0b2146;font:17px/1.6 Arial,sans-serif;--green:#1554be;--line:#cddcf3}
+body{margin:0;color:#0b2146;font:17px/1.6 Arial,sans-serif;--blue:#1554be;--line:#cddcf3}
 a{color:inherit;text-decoration:none}
-a:hover,summary:hover{color:var(--green)}
+a:hover,summary:hover{color:var(--blue)}
 a:focus-visible,summary:focus-visible{outline:3px solid #407dff;outline-offset:4px}
 .wrap{width:min(1152px,89%);margin:auto}
 header,.brand,nav,.buttons,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:24px}
@@ -19,16 +19,16 @@ nav{font-size:15px;font-weight:600;gap:36px}
 .btn{display:inline-flex;align-items:center;gap:22px;background:#1456cc;color:white;padding:14px 23px;border-radius:7px;font:bold 16px/1.4 Arial}
 .btn:hover{background:#102f68;color:white}
 header .btn{padding:11px 19px;background:#0b2146;font-size:15px}
-header .btn:hover{background:var(--green)}
+header .btn:hover{background:var(--blue)}
 .hero{background:radial-gradient(ellipse at 80% 55%,#d5e6ff,transparent 52%),#f1f6ff;border-block:1px solid var(--line);overflow:hidden}
 .top{display:grid;grid-template-columns:53% 47%;align-items:center;padding:68px 0 74px}
 .art{width:113%;margin-left:-4%;display:block}
-small{display:flex;align-items:center;gap:12px;font:bold 12px/1.5 monospace;letter-spacing:1.6px;color:var(--green);text-transform:uppercase}
+small{display:flex;align-items:center;gap:12px;font:bold 12px/1.5 monospace;letter-spacing:1.6px;color:var(--blue);text-transform:uppercase}
 small:before{content:'';width:27px;height:2px;background:currentColor}
 h1,h2,h3,p{margin:0}
 h1,h2,h3{line-height:1.06;letter-spacing:-.055em}
 h1{font-size:clamp(39px,4.85vw,63px);margin:23px 0}
-span{color:var(--green)}
+span{color:var(--blue)}
 p{color:#435977}
 .top p{font-size:19px;max-width:490px}
 .buttons{justify-content:start;margin-top:32px;font-size:16px;font-weight:bold;gap:28px}
@@ -36,11 +36,11 @@ section{padding:80px 0}
 h2{margin:14px 0 34px;font-size:clamp(36px,4vw,51px)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 article{padding:30px;border:1px solid var(--line);border-radius:12px}
-article svg{width:36px;height:36px;color:var(--green)}
+article svg{width:36px;height:36px;color:var(--blue)}
 h3{font-size:24px;letter-spacing:-.035em;margin:18px 0 12px}
 article p,details{font-size:16px}
 details{margin-top:18px}
-summary{cursor:pointer;color:var(--green);font-weight:bold;list-style:none}
+summary{cursor:pointer;color:var(--blue);font-weight:bold;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary:after{content:'+';float:right;font-size:20px;line-height:1.2}
 details[open] summary:after{content:'−'}
@@ -54,19 +54,26 @@ details p{margin-top:12px}
 .row{align-items:start;gap:8%}
 .row>div{flex:1}
 .row p{font-size:18px}
-.creds a{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:10px 0;font-size:15px;font-weight:bold}
-.creds a:after{content:'↗';color:var(--green)}
+.row p+p{margin-top:14px}
+.grc{grid-column:1/-1;background:#f1f6ff}
+.grc p{max-width:850px}
+.credentials{margin-top:44px;padding-top:24px;border-top:1px solid var(--line);text-align:center}
+.creds{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:30px}
+.creds a{font-size:14px;line-height:1.4;font-weight:bold}
+.creds img{display:block;object-fit:contain;margin:0 auto 14px;max-width:100%}
 #contact{background:#dceaff;text-align:center}
 #contact p{max-width:510px;margin:0 auto 24px}
 #contact h2{margin:0 0 16px}
 footer{padding:26px 0;font-size:14px}
 @media(max-width:1000px){
+.creds{grid-template-columns:repeat(3,1fr)}
 .grid{grid-template-columns:repeat(2,1fr)}
 #work .grid{grid-template-columns:1fr}
 nav{gap:16px}
 .buttons{gap:14px;font-size:14px}
 .btn{font-size:14px;padding:13px}
 }
+@media(max-width:540px){.creds{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:800px){
 header{flex-wrap:wrap;gap:0;padding-top:14px}
 nav{order:3;width:100%;padding:12px 0;font-size:14px}
@@ -96,7 +103,7 @@ small{font-size:11px}
 <div>
 <small>Independent IT consulting</small>
 <h1>Secure your systems.<br><span>Simplify your IT.</span></h1>
-<p>Get hands-on help protecting your business, upgrading on-premises infrastructure and moving workloads to the cloud.</p>
+<p>KMR Tech helps businesses secure networks, modernize on-premises systems, move to the cloud and prepare for audits.</p>
 <div class="buttons"><a class="btn" href="#contact">Discuss a project ↗</a><a href="#services">Explore services ↓</a></div>
 </div>
 <svg class="art" viewBox="0 0 -5 -35 620 520" aria-hidden="true">
@@ -137,7 +144,7 @@ small{font-size:11px}
 </g>
 </svg>
 </div></div>
-<section class="wrap" id="services"><small>Services</small><h2>Where I can help</h2>
+<section class="wrap" id="services"><small>Services</small><h2>IT consulting services</h2>
 <div class="grid">
 <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 2L21 6V11Q21 18 12 22Q3 18 3 11V6ZM8 11L11 14L16 9"/></svg><h3>Cybersecurity</h3><p>Find gaps in email, endpoint and network protection. Get a prioritized plan for closing them.</p><details><summary>Service details</summary><p>Review firewall rules and email authentication, centralize security logs and test alerts with your team.</p></details></article>
 <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 3H22V10H2ZM2 14H22V21H2ZM6 6.5H8M6 17.5H8"/></svg><h3>On-premises infrastructure</h3><p>Upgrade Windows servers, separate network traffic and plan for equipment failures.</p><details><summary>Service details</summary><p>Map server dependencies, review Active Directory and Group Policy, configure VLANs and document recovery steps.</p></details></article>
@@ -145,6 +152,12 @@ small{font-size:11px}
 <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7M3 21V19Q3 14 12 14M15 18L18 21L23 15"/></svg><h3>Identity &amp; access</h3><p>Make it easier for employees to sign in and remove access when someone leaves.</p><details><summary>Service details</summary><p>Connect Active Directory to Entra ID, set up single sign-on and roll out multifactor authentication and Conditional Access in stages.</p></details></article>
 <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 17H2V4H21V8M8 17V21M5 21H12M15 10H22V22H15Z"/></svg><h3>Device management</h3><p>Set consistent security standards across company laptops, desktops and mobile devices.</p><details><summary>Service details</summary><p>Configure Intune enrollment, disk encryption, update policies and compliance reporting. Test the setup with a small group before rollout.</p></details></article>
 <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 6L2 12L8 18M16 6L22 12L16 18M14 3L10 21"/></svg><h3>IT automation</h3><p>Reduce manual work in account setup, access reviews and recurring reports.</p><details><summary>Service details</summary><p>Build PowerShell scripts and workflows to collect account data, flag changes in privileged groups and deliver scheduled reports.</p></details></article>
+<article class="grc">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 4H4V22H20V4H16M8 2H16V6H8ZM8 13L11 16L16 10"/></svg>
+<h3>Governance, Risk &amp; Compliance (GRC)</h3>
+<p>Identify gaps in security controls, assign responsibility for fixing them and organize evidence before an audit.</p>
+<details><summary>Service details</summary><p>Review policies and access controls against a framework such as the NIST Cybersecurity Framework. Get a risk register with priorities, owners and target dates, plus an evidence checklist covering items such as access reviews, backup tests and change records.</p></details>
+</article>
 </div></section>
 <section id="work"><div class="wrap"><small>Project examples</small><h2>Past work</h2>
 <div class="grid">
@@ -152,12 +165,24 @@ small{font-size:11px}
 <article><b>02 / Cloud</b><h3>Moving VMware workloads to Azure</h3><p>Reviewed server dependencies, planned the order of migration and checked connectivity and application performance after cutover.</p></article>
 <article><b>03 / Devices</b><h3>Managing Windows and Mac devices together</h3><p>Cleaned up duplicate accounts, connected Active Directory to Entra ID and tested enrollment and compliance policies on both platforms.</p></article>
 </div></div></section>
-<section class="wrap row" id="about">
-<div><small>Your consultant</small><h2>Work directly with<br>Kevin Rivera</h2><p>I’ve spent over seven years managing infrastructure and security for organizations in professional services, recruiting, consumer goods and the nonprofit sector. I’ll work with your team to identify what needs attention first, test changes and document how to maintain them.</p></div>
-<div class="creds"><h3>Certifications</h3>
-<a href="https://www.credly.com/badges/b4c0e741-e6a5-4eb9-a143-36aa84234758/public_url">CompTIA Security+ (ce)</a><a href="https://www.credly.com/badges/258154a9-ab93-415b-b65c-40572641a6c2/public_url">CompTIA CySA+ (ce)</a><a href="https://www.credly.com/badges/edd0625c-28dc-4599-929a-36c3937a5f52/public_url">CompTIA PenTest+ (ce)</a><a href="https://learn.microsoft.com/api/credentials/share/en-us/KevinRivera-1147/91DFB47DB592F0B7?sharingId=C7CB5D16962175F3">Azure Administrator Associate</a><a href="https://learn.microsoft.com/api/credentials/share/en-us/KevinRivera-1147/CFF72B906F45B5B6?sharingId=C7CB5D16962175F3">Azure Solutions Architect Expert</a><a href="https://www.credly.com/badges/20354730-ad94-49e7-bbf4-8a56070f45a3/public_url">ISC2 Certified in Cybersecurity (CC)</a>
-</div></section>
-<section id="contact"><div class="wrap"><h2>What are you looking to change?</h2><p>Email me a brief description of your project, the systems you use and your ideal timeline. Leave out passwords and sensitive data.</p><a class="btn" href="mailto:contact@kmrtech.org?subject=IT%20consulting%20inquiry">contact@kmrtech.org ↗</a></div></section>
+<section class="wrap" id="about">
+<div class="row">
+<div><small>About KMR Tech</small><h2>IT consulting for businesses</h2></div>
+<div><p>KMR Tech helps businesses manage the systems they rely on, from office servers to cloud applications. Our consultant brings over seven years of experience supporting professional services firms, recruiting agencies, consumer goods companies and nonprofits.</p>
+<p>We work with your team to prioritize risks, test changes and document how to maintain your systems after the project ends.</p></div>
+</div>
+<div class="credentials"><h3>Professional certifications</h3>
+<p>Our consultant holds the following credentials. Select a badge to verify it with the issuer.</p>
+<div class="creds">
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/KevinRivera-1147/CFF72B906F45B5B6?sharingId=C7CB5D16962175F3"><img src="/images/certs/azure-architect.png" alt="" width="108" height="108">Microsoft Azure Solutions Architect Expert ↗</a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/KevinRivera-1147/91DFB47DB592F0B7?sharingId=C7CB5D16962175F3"><img src="/images/certs/azure-admin.png" alt="" width="108" height="108">Microsoft Azure Administrator Associate ↗</a>
+<a href="https://www.credly.com/badges/b4c0e741-e6a5-4eb9-a143-36aa84234758/public_url"><img src="/images/certs/Securityplus.png" alt="" width="108" height="108">CompTIA Security+ ↗</a>
+<a href="https://www.credly.com/badges/258154a9-ab93-415b-b65c-40572641a6c2/public_url"><img src="/images/certs/CySAplus.png" alt="" width="108" height="108">CompTIA CySA+ ↗</a>
+<a href="https://www.credly.com/badges/edd0625c-28dc-4599-929a-36c3937a5f52/public_url"><img src="/images/certs/PenTestplus.png" alt="" width="108" height="108">CompTIA PenTest+ ↗</a>
+<a href="https://www.credly.com/badges/20354730-ad94-49e7-bbf4-8a56070f45a3/public_url"><img src="/images/certs/isc2-cc.png" alt="" width="108" height="108">ISC2 Certified in Cybersecurity (CC) ↗</a>
+</div></div>
+</section>
+<section id="contact"><div class="wrap"><h2>What are you looking to change?</h2><p>Email us a brief description of your project, the systems you use and your ideal timeline. Leave out passwords and sensitive data.</p><a class="btn" href="mailto:contact@kmrtech.org?subject=IT%20consulting%20inquiry">contact@kmrtech.org ↗</a></div></section>
 </main>
 <footer class="wrap">© KMR Tech <a href="#home">Back to top ↑</a></footer>
 </body></html>
